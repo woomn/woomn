@@ -22,4 +22,4 @@ I build full-stack web apps and practise offensive security every day.
 A one-year **cybersecurity internship** (Pentest or SOC) for the 2027 academic year.
 
 ### 📫 Contact
-[TryHackMe](https://tryhackme.com/p/apisitnice731) · aphisit.tepsao.work@gmail.com
+[LinkedIn](https://www.linkedin.com/in/aphisit-tepsao-258573454/) · [TryHackMe](https://tryhackme.com/p/apisitnice731) · aphisit.tepsao.work@gmail.com
